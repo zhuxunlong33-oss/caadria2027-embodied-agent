@@ -426,9 +426,9 @@ In the report template, `Accessibility` denotes the mean of the sampled Euclidea
   </thead>
   <tbody>
     <tr>
-      <td valign="top"><strong>Exhibition circulation</strong><br>Narrative transition</td>
-      <td valign="top">“WHILE WALKING FROM HALL A TO HALL C, CAN YOU TELL ME WHERE THE TRANSITION OF THE CURATORIAL NARRATIVE SHOULD OCCUR? […]”</td>
-      <td valign="top">“The transition of the curatorial narrative […] should occur precisely within the liminal space between A Hall and C Hall.”</td>
+      <td valign="top"><strong>Exhibition circulation</strong><br>Visitor pacing and pause points</td>
+      <td valign="top">“IF THE EXHIBITION NEEDS A MOMENT OF DECELERATION, IN WHICH SEGMENT OF YOUR WALKING PATH DO YOU THINK WE SHOULD PLACE IT? […]”</td>
+      <td valign="top">“[…] I would suggest the transition into Hall C, or perhaps within Hall C itself. This segment, moving from the raw energy of A Hall to the more functional clarity of C Hall, offers an opportune pause. […] It is a natural point to introduce seating arrangements or a reflective installation that encourages a slower pace […]”</td>
     </tr>
     <tr>
       <td valign="top"><strong>Spatial well-being</strong><br>Simulated visitor</td>
